@@ -1,7 +1,7 @@
 # Credit Risk Classifier – Prototype
 
 Classifies loan applicants as **SAFE** or **RISKY** from their financial history.
-Uses a synthetic 20,000-applicant dataset (replace `data/applicants.csv` with real data, keep the column names).
+Uses a synthetic 20,000-applicant dataset
 
 ## Run
     ./run_all.sh            # install, generate data, train, demo
